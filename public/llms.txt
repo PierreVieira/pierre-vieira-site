@@ -23,7 +23,7 @@ The portfolio is one page, available in English, Portuguese (`?lang=pt`) and Spa
 ## Apps
 
 - [Blitz Split](https://blitzsplit.com/): an offline-first app to split bills among friends, for Android, iOS, macOS and web. [Google Play](https://play.google.com/store/apps/details?id=com.quare.blitzsplit), [source code](https://github.com/Quartel-Enterprise/blitz-split-client).
-- [Bible Planner](https://www.bibleplanner.app/): Bible reading plans with a daily AI study, for Android, iOS and desktop, live with paying users. [App Store](https://apps.apple.com/app/id6756151777), [Google Play](https://play.google.com/store/apps/details?id=com.quare.bibleplanner), [source code](https://github.com/Quartel-Enterprise/bible-planner-mobile-client).
+- [Bible Planner](https://www.bibleplanner.app/): Bible reading plans with a daily AI study, for Android, iOS and desktop, live with paying users. [App Store](https://apps.apple.com/app/id6756151777), [Google Play](https://play.google.com/store/apps/details?id=com.quare.bibleplanner), [source code](https://github.com/Quartel-Enterprise/bible-planner-client).
 
 ## Optional
 
