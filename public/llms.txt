@@ -1,6 +1,6 @@
 # Pierre Vieira
 
-> Senior software engineer building apps people use every day. Shipped products at Super, Toyota, Arlo, Mercado Libre, iFood and Studio Sol, and the maker of Blitz Split and Bible Planner. Based in Brazil, works remotely (UTC−3) in English, Portuguese and Spanish.
+> Senior software engineer building apps people use every day. Shipped products at Super, Toyota, Arlo, Mercado Libre, iFood and Studio Sol, and the maker of Bible Planner and Blitz Split. Based in Brazil, works remotely (UTC−3) in English, Portuguese and Spanish.
 
 The portfolio is one page, available in English, Portuguese (`?lang=pt`) and Spanish (`?lang=es`). Android and Kotlin Multiplatform are the core of the work: Kotlin, Jetpack Compose, Compose Multiplatform and server-driven UI.
 
@@ -22,8 +22,8 @@ The portfolio is one page, available in English, Portuguese (`?lang=pt`) and Spa
 
 ## Apps
 
-- [Blitz Split](https://blitzsplit.com/): an offline-first app to split bills among friends, for Android, iOS, macOS and web. [Google Play](https://play.google.com/store/apps/details?id=com.quare.blitzsplit), [source code](https://github.com/Quartel-Enterprise/blitz-split-client).
 - [Bible Planner](https://www.bibleplanner.app/): Bible reading plans with a daily AI study, for Android, iOS and desktop, live with paying users. [App Store](https://apps.apple.com/app/id6756151777), [Google Play](https://play.google.com/store/apps/details?id=com.quare.bibleplanner), [source code](https://github.com/Quartel-Enterprise/bible-planner-client).
+- [Blitz Split](https://blitzsplit.com/): an offline-first app to split bills among friends, for Android, iOS, macOS and web. [Google Play](https://play.google.com/store/apps/details?id=com.quare.blitzsplit), [source code](https://github.com/Quartel-Enterprise/blitz-split-client).
 
 ## Optional
 
