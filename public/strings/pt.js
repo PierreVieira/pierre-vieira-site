@@ -5,7 +5,7 @@
 window.SITE_STRINGS = window.SITE_STRINGS || {};
 window.SITE_STRINGS.pt = {
   metaTitle: "Pierre Vieira · Engenheiro de Software Sênior",
-  metaDescription: "Engenheiro de software sênior, criando apps que as pessoas usam todos os dias. Entregou produtos na Super, Toyota, Arlo, Mercado Livre, iFood e Studio Sol, e criador do Bora Rachar e do Bible Planner.",
+  metaDescription: "Engenheiro de software sênior, criando apps que as pessoas usam todos os dias. Entregou produtos na Super, Toyota, Arlo, Mercado Livre, iFood e Studio Sol, e criador do Bible Planner e do Bora Rachar.",
   skip: "Pular para o conteúdo",
   brandLabel: "Pierre Vieira, início",
   heroGithubLabel: "O código deste site no GitHub",
@@ -66,9 +66,10 @@ window.SITE_STRINGS.pt = {
   biblePoint2: "Destaques e anotações sincronizados com a sua conta.",
   biblePoint3: "Um estudo diário com IA: resumo da passagem, contexto histórico e perguntas para reflexão.",
   biblePoint4: "Um assistente de chat que já conhece a leitura do dia.",
+  biblePoint5: "Episódios sobre cada um dos 66 livros da Bíblia, para assistir ou só ouvir, todos liberados no Pro.",
   biblePlatforms: "Android, iOS e desktop",
   bibleShot1: "Bible Planner: a leitura de hoje e o progresso do plano",
-  bibleShot2: "Bible Planner: o estudo diário de uma passagem",
+  bibleShot2: "Bible Planner: os episódios sobre cada livro",
 
   experienceTitle: "<span data-years=\"word\">Seis</span> anos entregando apps, <span class=\"dim\">em apostas esportivas, carros elétricos, câmeras, pagamentos, delivery e música.</span>",
   now: "Atual",

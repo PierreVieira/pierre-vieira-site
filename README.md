@@ -3,7 +3,7 @@
 <a href="docs/images/readme-hero-light.webp#gh-light-mode-only"><img alt="pierrevieira.com in a desktop browser and on a phone: the portrait, &quot;I build apps people use every day.&quot;, the résumé and the numbers" src="docs/images/readme-hero-light.webp#gh-light-mode-only"></a>
 <a href="docs/images/readme-hero-dark.webp#gh-dark-mode-only"><img alt="pierrevieira.com in a desktop browser and on a phone: the portrait, &quot;I build apps people use every day.&quot;, the résumé and the numbers" src="docs/images/readme-hero-dark.webp#gh-dark-mode-only"></a>
 
-Pierre Vieira's portfolio: one responsive page with his apps (Blitz Split and Bible Planner), experience, skills,
+Pierre Vieira's portfolio: one responsive page with his apps (Bible Planner and Blitz Split), experience, skills,
 talks and contact, in English, Portuguese (Brazil) and Spanish, light and dark.
 
 Plain HTML, CSS and JavaScript with no build and no dependencies. The image above is the page itself, at a desktop's

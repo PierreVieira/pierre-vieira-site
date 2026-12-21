@@ -5,7 +5,7 @@
 window.SITE_STRINGS = window.SITE_STRINGS || {};
 window.SITE_STRINGS.es = {
   metaTitle: "Pierre Vieira · Ingeniero de Software Senior",
-  metaDescription: "Ingeniero de software senior que crea apps que la gente usa todos los días. Lanzó productos en Super, Toyota, Arlo, Mercado Libre, iFood y Studio Sol, y creador de Blitz Split y Bible Planner.",
+  metaDescription: "Ingeniero de software senior que crea apps que la gente usa todos los días. Lanzó productos en Super, Toyota, Arlo, Mercado Libre, iFood y Studio Sol, y creador de Bible Planner y Blitz Split.",
   skip: "Saltar al contenido",
   brandLabel: "Pierre Vieira, inicio",
   heroGithubLabel: "El código de este sitio en GitHub",
@@ -66,9 +66,10 @@ window.SITE_STRINGS.es = {
   biblePoint2: "Subrayados y notas sincronizados con tu cuenta.",
   biblePoint3: "Un estudio diario con IA: resumen del pasaje, su contexto histórico y preguntas de reflexión.",
   biblePoint4: "Un asistente de chat que ya conoce la lectura del día.",
+  biblePoint5: "Episodios sobre cada uno de los 66 libros de la Biblia, para ver o solo escuchar, todos disponibles con Pro.",
   biblePlatforms: "Android, iOS y escritorio",
   bibleShot1: "Bible Planner: la lectura de hoy y el progreso del plan",
-  bibleShot2: "Bible Planner: el estudio diario de un pasaje",
+  bibleShot2: "Bible Planner: los episodios sobre cada libro",
 
   experienceTitle: "<span data-years=\"word\">Seis</span> años lanzando apps, <span class=\"dim\">en apuestas deportivas, autos eléctricos, cámaras, pagos, delivery y música.</span>",
   now: "Actual",
