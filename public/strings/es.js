@@ -66,6 +66,7 @@ window.SITE_STRINGS.es = {
   biblePoint2: "Subrayados y notas sincronizados con tu cuenta.",
   biblePoint3: "Un estudio diario con IA: resumen del pasaje, su contexto histórico y preguntas de reflexión.",
   biblePoint4: "Un asistente de chat que ya conoce la lectura del día.",
+  biblePoint5: "Episodios sobre cada uno de los 66 libros de la Biblia, para ver o solo escuchar, todos disponibles con Pro.",
   biblePlatforms: "Android, iOS y escritorio",
   bibleShot1: "Bible Planner: la lectura de hoy y el progreso del plan",
   bibleShot2: "Bible Planner: los episodios sobre cada libro",
