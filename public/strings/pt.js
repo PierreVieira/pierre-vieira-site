@@ -68,7 +68,7 @@ window.SITE_STRINGS.pt = {
   biblePoint4: "Um assistente de chat que já conhece a leitura do dia.",
   biblePlatforms: "Android, iOS e desktop",
   bibleShot1: "Bible Planner: a leitura de hoje e o progresso do plano",
-  bibleShot2: "Bible Planner: os episódios em vídeo sobre cada livro",
+  bibleShot2: "Bible Planner: os episódios sobre cada livro",
 
   experienceTitle: "<span data-years=\"word\">Seis</span> anos entregando apps, <span class=\"dim\">em apostas esportivas, carros elétricos, câmeras, pagamentos, delivery e música.</span>",
   now: "Atual",
